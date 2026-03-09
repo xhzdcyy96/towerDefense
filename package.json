@@ -1,0 +1,20 @@
+{
+  "name": "tower-defense-game",
+  "version": "1.0.0",
+  "description": "纯JavaScript实现的塔防游戏",
+  "scripts": {
+    "dev": "http-server -p 8080",
+    "build": "echo 'Build completed'"
+  },
+  "keywords": [
+    "tower-defense",
+    "game",
+    "phaser",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
